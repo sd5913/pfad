@@ -113,6 +113,6 @@ can show people. Treat them accordingly.
 | 10 | [Persistent models and a talking handbook](week10/README.md) |
 | 11 | [Agents, tools and evidence - Blender and authenticated apps (19 November 2026)](week11/README.md) |
 | 12 | [Course review and group-project delivery (26 November 2026)](week12/README.md) |
-| 13 | [Final quiz, revision and project support - class date TBC](week13/README.md) |
+| 13 | [Final quiz, AMA, showcase and project support (3 December 2026)](week13/README.md) |
 
 More lands each week.

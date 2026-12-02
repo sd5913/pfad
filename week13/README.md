@@ -1,24 +1,34 @@
-# Week 13: final project support
+# Week 13: final project showcase and support
 
-**Final class date and tutorial scheduling TBC.** The final Canvas quiz is
-**10:00-10:30 HKT, 30 minutes**. Follow the instructor and actual Canvas
-instructions for everything else about that assessment. This page is the
-**separate 120-minute final support tutorial**, including help for unfinished
-projects. Some tutorials may move; await the confirmed arrangements. It adds
-no new technical practical, upload, grade or compulsory defence.
+**Thursday 3 December 2026. Afternoon tutorials: V1102 and V1121.**
 
-The outcome is a more reproducible project and a short, owned list of final
-fixes. You should be able to explain one interaction, diagnose its largest
-remaining blocker, and show what another person actually observed. The
-lecture's public diagnosis prompts are revision, not graded quiz questions.
-Use only material actually delivered when preparing for the quiz. Weeks 9-12
-are approved production drafts at this page's preparation on 29 October;
-check the instructor's final delivered scope before treating them as coverage.
+The final Canvas quiz opens at **10:30**, with a **30-minute timer**. The
+subject AMA follows the quiz. Follow the instructor and actual Canvas
+instructions for permitted assistance and assessment settings.
+
+This is the separate **120-minute afternoon project-support tutorial**,
+including help for unfinished projects and the class showcase contribution.
+Each team already has a card in
+[sd5913/projects-2026](https://github.com/sd5913/projects-2026).
+Follow the [complete showcase contribution guide](SHOWCASE.md) to update it.
+
+> Your day is done when I merge your project's PR into the showcase-repo
+
+Submit **one PR per team**, pass the card validation, respond to review on the
+same branch and leave the merge to the instructor. The showcase card links to
+your team's existing source and optional demo; it is not a replacement project
+repository. Today's checkpoint does not move the final project deadline or
+replace the existing Canvas repository submission.
+
+Work on your own project's core interaction, a visitor's experience and the
+next small fix. No new technical practical or compulsory defence is assigned.
+The [Week 12 recap](https://sd5913.github.io/teaching/week12/) and original
+weekly examples remain references for the subject AMA and targeted help.
 
 ## Prepare your existing work
 
-Bring your laptop, power, shared repository URL, current README and existing
-progress record. Use the setup for **your project**, including its declared
+Bring your laptop, power, shared repository URL, current README, showcase PR
+and existing progress record. Use the setup for **your project**, including its declared
 Python/runtime version, permitted sample inputs and any device requirements.
 This is not a request to install another engine, database or AI service.
 A partner machine is useful; a separate fresh folder on your machine is an
@@ -36,17 +46,18 @@ the tutor; record that the corresponding live check remains incomplete.
 
 | Minutes | Purpose | Useful evidence in your existing record |
 | --- | --- | --- |
-| 0-15 | Triage every team | Current state, largest blocker, next check and owner |
-| 15-45 | Setup/run/core blockers | One normal interaction or smallest reproducible failure |
-| 45-60 | Peer fresh run | Source revision, actual command/result, missing instruction |
+| 0-15 | Triage every team; find its existing showcase card | Current version, largest blocker, working branch |
+| 15-45 | Setup/run/core blockers and visitor link | One normal interaction or smallest reproducible failure |
+| 45-60 | Peer trial and card check | Source revision, actual result, accurate description/link |
 | 60-70 | Break | Save work; release camera/audio/network resources |
-| 70-100 | Final tutor review and targeted fixes | Checked fix or a bounded unresolved issue |
-| 100-115 | README/build/access/credits | Delivery checklist with honest remaining limits |
-| 115-120 | Final owners/actions | Essential fix, owner, recheck time before deadline |
+| 70-100 | Final tutor review, fixes and showcase PR | Checked fix, validation and review feedback |
+| 100-115 | README/build/access/credits; finish showcase contribution | Honest card and delivery details; one PR per team |
+| 115-120 | Check PR status and respond to review | Instructor merge, or the precise remaining review request |
 
 Tutors can reorder the help queue, keeping the break and support time. Reviews
-use the existing progress record and execution criterion. These notes are for
-your team, not a new Canvas upload or assessed presentation.
+use the existing progress record and execution criterion. The showcase PR is
+one contribution per team; the instructor's merge is today's completion
+checkpoint. No extra Canvas upload or assessed presentation is introduced.
 
 ## 0-15: choose a support queue
 
@@ -106,10 +117,9 @@ Use the earlier README for prerequisites and its complete stop/recovery steps.
 | Creative-app state versus tool result | [Week 11](../week11/README.md) | Check saved scene and actual application result with the installed route |
 | Agent choices and stopping evidence | [Week 12](../week12/README.md) | Trace goal, request/result, failed check, adaptation and stop; distinguish replay from live model choice |
 
-Weeks 7/8 are merged course references. Later-week recovery routes must match
-the versions actually delivered; they are being revised during preparation.
-Do not start their model downloads, app installs or paid calls merely to finish
-Week 13. Your own project's working route takes priority.
+These are the delivered course references. Use the versions linked from the
+current weekly README. Do not start model downloads, app installs or paid calls
+merely to finish Week 13. Your own project's working route takes priority.
 
 ## 45-60: let a peer try a fresh run
 
@@ -195,18 +205,21 @@ actual Canvas assignment. Keep final fixes in your existing progress record.
   do not invent a new upload or hand-in format. Continue working until the
   existing deadline as allowed by the brief.
 
-## 115-120: leave with an owned plan
+## 115-120: confirm the showcase contribution
 
-Choose one essential remaining fix, its owner and a recheck time. Put optional
-features after it. If the project is still blocked, name the smallest runnable
-path and the next tutor/teammate check; do not describe an unrun idea as finished.
-Keep the public README honest about limitations.
+Open your team's showcase PR. Check that it changes only your YAML and
+optional thumbnail, passes **Validate cards and build**, and contains the
+information needed to try the project. Respond to feedback on the same branch.
+The instructor reviews and merges; a green check alone is not the completion
+checkpoint. See [SHOWCASE.md](SHOWCASE.md) for the browser steps and supported
+source-only/default-image options.
 
-The group project remains **40% of the course**, with **25% idea / 50% code /
-25% execution** within its mark. The deadline remains **6 December 2026,
-23:59 HKT**. Final class date/tutorial arrangements being TBC does not change
-that deadline. There is no new attendance mark, upload, compulsory defence,
-required technology or new assessment here.
+After merge and Pages deployment, check the live card and its visitor link.
+Keep the next essential project fix, owner and recheck time in your existing
+progress record. The group project remains **40% of the course**, with
+**25% idea / 50% code / 25% execution** within its mark. The deadline remains
+**Sunday 6 December 2026, 23:59 HKT**. Keep the submitted Canvas repository URL
+current. Today's showcase checkpoint does not change those assessment rules.
 
 ## Optional familiar revision: a bounded loop
 
@@ -238,11 +251,16 @@ your directory and course revision before installing anything.
 
 ## Sources and verification limits
 
-Prepared 29 October 2026. Optional loop commands and both existing tests were
-checked on Linux with uv 0.13.6 / Python 3.14.8; the script declares Python
-3.10+. This does not verify every team's project, Windows/macOS setup, GUI
-hardware, Canvas permissions, actual fresh peer run or final support scheduling.
-Those checks happen with the team/tutor, with real results recorded.
+Updated 2 December 2026 for the instructor-confirmed final class, afternoon
+rooms and showcase contribution. The two existing optional-loop subprocess
+tests pass in the laptop workspace's Python 3.12 environment; the script
+requires Python 3.10+. These checks do not verify every team's project,
+Windows/macOS setup, GUI hardware, Canvas permissions or a fresh visitor trial.
+Those checks happen with the team/tutor and actual results recorded.
+
+The showcase instructions were checked against projects-2026 main
+`9b8c1780630aea5dd8aef2c31fa8765db00e60dd`. This guide does not alter that
+repository or claim a student's card has already been merged.
 
 - [uv script documentation](https://docs.astral.sh/uv/guides/scripts/), checked
   through Context7 on 29 October: inline metadata isolates script dependencies.
