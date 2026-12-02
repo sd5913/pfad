@@ -2,9 +2,11 @@
 
 **Thursday 3 December 2026. Afternoon tutorials: V1102 and V1121.**
 
-The final Canvas quiz opens at **10:30**, with a **30-minute timer**. The
-subject AMA follows the quiz. Follow the instructor and actual Canvas
-instructions for permitted assistance and assessment settings.
+The final Canvas quiz opens at **10:30**, with a **30-minute attempt timer**
+and a **hard stop at 11:05**. The subject AMA follows at **11:05**. Submit
+before your timer expires or the hard stop, whichever comes first. Follow the
+instructor and actual Canvas instructions for permitted assistance and
+assessment settings.
 
 This is the separate **120-minute afternoon project-support tutorial**,
 including help for unfinished projects and the class showcase contribution.
