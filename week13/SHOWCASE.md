@@ -70,7 +70,7 @@ select your fork and branch.
 
 Use a title such as **Update showcase card: Elemental Journey**. In
 **Files changed**, check that you changed only your team's YAML and optional
-thumbnail. Include the demo link and anything the reviewer needs to try it.
+thumbnail. Include a demo link if available and anything the reviewer needs to try it.
 
 Wait for **Validate cards and build**. If it fails or the instructor requests a
 change, commit the fix to the same branch; the same PR updates automatically.

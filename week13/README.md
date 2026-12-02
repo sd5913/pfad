@@ -27,7 +27,7 @@ weekly examples remain references for the subject AMA and targeted help.
 
 ## Prepare your existing work
 
-Bring your laptop, power, shared repository URL, current README, showcase PR
+Bring your laptop, power, shared repository URL, current README, showcase card or open PR
 and existing progress record. Use the setup for **your project**, including its declared
 Python/runtime version, permitted sample inputs and any device requirements.
 This is not a request to install another engine, database or AI service.
